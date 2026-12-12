@@ -1,0 +1,458 @@
+{
+  "n_test": 429,
+  "views": [
+    "DV",
+    "LeftLat",
+    "RightLat"
+  ],
+  "baseline": "late_score: mean",
+  "strategies": {
+    "single: DV": {
+      "level": "single",
+      "fusion_depth": -1,
+      "val_auc": 0.8337002889775698,
+      "test_auc": 0.7709988050889155,
+      "ci95": [
+        0.7126969380173747,
+        0.8291126390207214
+      ],
+      "threshold_val": 0.04998023435473442,
+      "delta_vs_mean_ensemble": {
+        "delta": -0.0798179808946745,
+        "ci95": [
+          -0.12226043363763117,
+          -0.041969117771832216
+        ],
+        "significant": true
+      },
+      "best_epoch": 28,
+      "attention_weights": null,
+      "sensitivity": 0.6951219512195121,
+      "specificity": 0.7146974063400576,
+      "ppv": 0.36538461538461536,
+      "npv": 0.9084249084249084
+    },
+    "single: LeftLat": {
+      "level": "single",
+      "fusion_depth": -1,
+      "val_auc": 0.8652329011456403,
+      "test_auc": 0.8117663597385254,
+      "ci95": [
+        0.7616922225510449,
+        0.862250816993464
+      ],
+      "threshold_val": 0.33829477429389954,
+      "delta_vs_mean_ensemble": {
+        "delta": -0.0396016032370376,
+        "ci95": [
+          -0.06885465739033184,
+          -0.010455170099304916
+        ],
+        "significant": true
+      },
+      "best_epoch": 8,
+      "attention_weights": null,
+      "sensitivity": 0.7926829268292683,
+      "specificity": 0.6829971181556196,
+      "ppv": 0.37142857142857144,
+      "npv": 0.9330708661417323
+    },
+    "single: RightLat": {
+      "level": "single",
+      "fusion_depth": -1,
+      "val_auc": 0.8265418124442615,
+      "test_auc": 0.8247698038940043,
+      "ci95": [
+        0.7760889324087517,
+        0.8707017862152623
+      ],
+      "threshold_val": 0.574184238910675,
+      "delta_vs_mean_ensemble": {
+        "delta": -0.026458918325831107,
+        "ci95": [
+          -0.05909194178103684,
+          0.005108786578185
+        ],
+        "significant": false
+      },
+      "best_epoch": 8,
+      "attention_weights": null,
+      "sensitivity": 0.7317073170731707,
+      "specificity": 0.7752161383285303,
+      "ppv": 0.43478260869565216,
+      "npv": 0.9243986254295533
+    },
+    "early: early_channel": {
+      "level": "early",
+      "fusion_depth": 0,
+      "val_auc": 0.8281959543140223,
+      "test_auc": 0.7831939270401349,
+      "ci95": [
+        0.72295329713534,
+        0.8411078761820877
+      ],
+      "threshold_val": 0.557205080986023,
+      "delta_vs_mean_ensemble": {
+        "delta": -0.06805004731351198,
+        "ci95": [
+          -0.11321128239046029,
+          -0.02216402779142248
+        ],
+        "significant": true
+      },
+      "best_epoch": 7,
+      "attention_weights": null,
+      "sensitivity": 0.6951219512195121,
+      "specificity": 0.723342939481268,
+      "ppv": 0.37254901960784315,
+      "npv": 0.9094202898550725
+    },
+    "early: early_tile": {
+      "level": "early",
+      "fusion_depth": 0,
+      "val_auc": 0.8675863492500343,
+      "test_auc": 0.8119420819568427,
+      "ci95": [
+        0.7589875208111255,
+        0.8637295985446095
+      ],
+      "threshold_val": 0.6993445158004761,
+      "delta_vs_mean_ensemble": {
+        "delta": -0.03897352811344788,
+        "ci95": [
+          -0.07366879104956747,
+          -0.00418009767492133
+        ],
+        "significant": true
+      },
+      "best_epoch": 17,
+      "attention_weights": null,
+      "sensitivity": 0.5487804878048781,
+      "specificity": 0.8876080691642652,
+      "ppv": 0.5357142857142857,
+      "npv": 0.8927536231884058
+    },
+    "mid: mid (stage 3)": {
+      "level": "mid",
+      "fusion_depth": 3,
+      "val_auc": 0.8217283610843539,
+      "test_auc": 0.7737049272510017,
+      "ci95": [
+        0.7128646236030084,
+        0.8291653268605466
+      ],
+      "threshold_val": 0.21684493124485016,
+      "delta_vs_mean_ensemble": {
+        "delta": -0.07827241594407519,
+        "ci95": [
+          -0.12154158828731892,
+          -0.03647096803896014
+        ],
+        "significant": true
+      },
+      "best_epoch": 11,
+      "attention_weights": null,
+      "sensitivity": 0.7804878048780488,
+      "specificity": 0.6109510086455331,
+      "ppv": 0.32160804020100503,
+      "npv": 0.9217391304347826
+    },
+    "mid: mid (stage 5)": {
+      "level": "mid",
+      "fusion_depth": 5,
+      "val_auc": 0.8645589651850832,
+      "test_auc": 0.7760947494201167,
+      "ci95": [
+        0.7126238392761944,
+        0.8372787685323202
+      ],
+      "threshold_val": 0.8568927645683289,
+      "delta_vs_mean_ensemble": {
+        "delta": -0.07535235992224387,
+        "ci95": [
+          -0.11932740653830519,
+          -0.03146807425239459
+        ],
+        "significant": true
+      },
+      "best_epoch": 6,
+      "attention_weights": null,
+      "sensitivity": 0.6341463414634146,
+      "specificity": 0.8328530259365994,
+      "ppv": 0.4727272727272727,
+      "npv": 0.9059561128526645
+    },
+    "mid: mid (stage 7)": {
+      "level": "mid",
+      "fusion_depth": 7,
+      "val_auc": 0.8745355717627631,
+      "test_auc": 0.7814718493006255,
+      "ci95": [
+        0.7188190641024962,
+        0.8410956527173996
+      ],
+      "threshold_val": 0.2084210067987442,
+      "delta_vs_mean_ensemble": {
+        "delta": -0.0693996480825435,
+        "ci95": [
+          -0.11220571805173218,
+          -0.029979073228375955
+        ],
+        "significant": true
+      },
+      "best_epoch": 7,
+      "attention_weights": null,
+      "sensitivity": 0.6097560975609756,
+      "specificity": 0.7694524495677233,
+      "ppv": 0.38461538461538464,
+      "npv": 0.8929765886287625
+    },
+    "late_feature: attention": {
+      "level": "late_feature",
+      "fusion_depth": 9,
+      "val_auc": 0.8754644282372368,
+      "test_auc": 0.8382301258171083,
+      "ci95": [
+        0.7882911138963258,
+        0.8841032608695654
+      ],
+      "threshold_val": 0.5128440856933594,
+      "delta_vs_mean_ensemble": {
+        "delta": -0.013008528917919666,
+        "ci95": [
+          -0.0487244807396737,
+          0.02112594669299939
+        ],
+        "significant": false
+      },
+      "best_epoch": 7,
+      "attention_weights": {
+        "DV": 0.04276333004236221,
+        "LeftLat": 0.5248997807502747,
+        "RightLat": 0.43233683705329895
+      },
+      "sensitivity": 0.6463414634146342,
+      "specificity": 0.829971181556196,
+      "ppv": 0.4732142857142857,
+      "npv": 0.9085173501577287
+    },
+    "late_feature: concat": {
+      "level": "late_feature",
+      "fusion_depth": 9,
+      "val_auc": 0.8654878216595568,
+      "test_auc": 0.8254726927672734,
+      "ci95": [
+        0.7752154827624617,
+        0.8757805005589815
+      ],
+      "threshold_val": 0.5975112915039062,
+      "delta_vs_mean_ensemble": {
+        "delta": -0.02570659023238251,
+        "ci95": [
+          -0.05187337692091699,
+          0.0019245985841247167
+        ],
+        "significant": false
+      },
+      "best_epoch": 14,
+      "attention_weights": null,
+      "sensitivity": 0.7195121951219512,
+      "specificity": 0.7780979827089337,
+      "ppv": 0.4338235294117647,
+      "npv": 0.9215017064846417
+    },
+    "late_feature: max": {
+      "level": "late_feature",
+      "fusion_depth": 9,
+      "val_auc": 0.8591922388881245,
+      "test_auc": 0.8044563154565264,
+      "ci95": [
+        0.7518383617285694,
+        0.8563139616565704
+      ],
+      "threshold_val": 0.13114070892333984,
+      "delta_vs_mean_ensemble": {
+        "delta": -0.046195860562542636,
+        "ci95": [
+          -0.08047391618043803,
+          -0.012881150062952191
+        ],
+        "significant": true
+      },
+      "best_epoch": 9,
+      "attention_weights": null,
+      "sensitivity": 0.6829268292682927,
+      "specificity": 0.7809798270893372,
+      "ppv": 0.42424242424242425,
+      "npv": 0.9124579124579124
+    },
+    "late_feature: mean": {
+      "level": "late_feature",
+      "fusion_depth": 9,
+      "val_auc": 0.8552704004403467,
+      "test_auc": 0.8298657482252055,
+      "ci95": [
+        0.7794065275682922,
+        0.8791827319828655
+      ],
+      "threshold_val": 0.6098525524139404,
+      "delta_vs_mean_ensemble": {
+        "delta": -0.02119748457366194,
+        "ci95": [
+          -0.05420427019838029,
+          0.010739502262201687
+        ],
+        "significant": false
+      },
+      "best_epoch": 8,
+      "attention_weights": null,
+      "sensitivity": 0.6829268292682927,
+      "specificity": 0.7982708933717579,
+      "ppv": 0.4444444444444444,
+      "npv": 0.9141914191419142
+    },
+    "late_score: logit_mean": {
+      "level": "late_score",
+      "fusion_depth": 10,
+      "val_auc": 0.8864386954726847,
+      "test_auc": 0.8339425036901666,
+      "ci95": [
+        0.7866830085114382,
+        0.8812627916596805
+      ],
+      "threshold_val": -0.1967178057238633,
+      "delta_vs_mean_ensemble": {
+        "delta": -0.017052995886875814,
+        "ci95": [
+          -0.034723197103408654,
+          -0.0012734255022512195
+        ],
+        "significant": true
+      },
+      "best_epoch": null,
+      "attention_weights": null,
+      "sensitivity": 0.6463414634146342,
+      "specificity": 0.8501440922190202,
+      "ppv": 0.5047619047619047,
+      "npv": 0.9104938271604939
+    },
+    "late_score: max": {
+      "level": "late_score",
+      "fusion_depth": 10,
+      "val_auc": 0.8684119994495666,
+      "test_auc": 0.8406902368735504,
+      "ci95": [
+        0.7964986207693195,
+        0.8838927858107996
+      ],
+      "threshold_val": 0.7447385,
+      "delta_vs_mean_ensemble": {
+        "delta": -0.010258523910594477,
+        "ci95": [
+          -0.02828990825324318,
+          0.006277491084090899
+        ],
+        "significant": false
+      },
+      "best_epoch": null,
+      "attention_weights": null,
+      "sensitivity": 0.7317073170731707,
+      "specificity": 0.7406340057636888,
+      "ppv": 0.4,
+      "npv": 0.921146953405018
+    },
+    "late_score: mean": {
+      "level": "late_score",
+      "fusion_depth": 10,
+      "val_auc": 0.8872299435805697,
+      "test_auc": 0.85105784775427,
+      "ci95": [
+        0.8044562288661086,
+        0.8946274567532104
+      ],
+      "threshold_val": 0.46824909666666664,
+      "delta_vs_mean_ensemble": null,
+      "best_epoch": null,
+      "attention_weights": null,
+      "sensitivity": 0.6951219512195121,
+      "specificity": 0.8213256484149856,
+      "ppv": 0.4789915966386555,
+      "npv": 0.9193548387096774
+    },
+    "late_score: noisy_or": {
+      "level": "late_score",
+      "fusion_depth": 10,
+      "val_auc": 0.8833081051327921,
+      "test_auc": 0.8490194700217896,
+      "ci95": [
+        0.8022929553776506,
+        0.8931000589759344
+      ],
+      "threshold_val": 0.9258137251489902,
+      "delta_vs_mean_ensemble": {
+        "delta": -0.0020446207523177177,
+        "ci95": [
+          -0.010866670955399876,
+          0.005947010186686991
+        ],
+        "significant": false
+      },
+      "best_epoch": null,
+      "attention_weights": null,
+      "sensitivity": 0.7073170731707317,
+      "specificity": 0.7953890489913544,
+      "ppv": 0.4496124031007752,
+      "npv": 0.92
+    },
+    "late_score: stack_lr": {
+      "level": "late_score",
+      "fusion_depth": 10,
+      "val_auc": 0.8971377459749552,
+      "test_auc": 0.8412876924158291,
+      "ci95": [
+        0.7936247846835176,
+        0.8885965701265215
+      ],
+      "threshold_val": 0.19437668361633406,
+      "delta_vs_mean_ensemble": {
+        "delta": -0.009837369646476664,
+        "ci95": [
+          -0.02456817717605273,
+          0.003933552716270605
+        ],
+        "significant": false
+      },
+      "best_epoch": null,
+      "attention_weights": null,
+      "sensitivity": 0.7317073170731707,
+      "specificity": 0.7752161383285303,
+      "ppv": 0.43478260869565216,
+      "npv": 0.9243986254295533
+    },
+    "late_score: wmean_auc": {
+      "level": "late_score",
+      "fusion_depth": 10,
+      "val_auc": 0.8874707582221,
+      "test_auc": 0.8509172699796161,
+      "ci95": [
+        0.8040342328684228,
+        0.8947626987180661
+      ],
+      "threshold_val": 0.46699988116439106,
+      "delta_vs_mean_ensemble": {
+        "delta": -0.00015932004249531368,
+        "ci95": [
+          -0.0012206626341240868,
+          0.000975035599022672
+        ],
+        "significant": false
+      },
+      "best_epoch": null,
+      "attention_weights": null,
+      "sensitivity": 0.6951219512195121,
+      "specificity": 0.8184438040345822,
+      "ppv": 0.475,
+      "npv": 0.919093851132686
+    }
+  }
+}

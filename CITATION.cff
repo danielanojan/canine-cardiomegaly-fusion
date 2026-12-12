@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "When Averaging Is Enough: Multi-View and Clinical-Metadata Fusion for Cardiomegaly Detection in Canine Thoracic Radiographs"
+type: software
+license: MIT
+authors:
+  - family-names: Atputharuban
+    given-names: Daniel
+  - family-names: Neill
+    given-names: Charlie
+  - family-names: Hoey
+    given-names: Séamus
+  - family-names: Lawlor
+    given-names: Aonghus
+preferred-citation:
+  type: conference-paper
+  title: "When Averaging Is Enough: Multi-View and Clinical-Metadata Fusion for Cardiomegaly Detection in Canine Thoracic Radiographs"
+  authors:
+    - family-names: Atputharuban
+      given-names: Daniel
+    - family-names: Neill
+      given-names: Charlie
+    - family-names: Hoey
+      given-names: Séamus
+    - family-names: Lawlor
+      given-names: Aonghus
+  collection-title: "Medical Imaging with Deep Learning (MIDL)"
+  year: 2027
+  notes: "Under review"

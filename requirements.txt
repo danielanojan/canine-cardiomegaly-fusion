@@ -1,0 +1,21 @@
+# Training / analysis environment (tested: Python 3.9.23, CUDA 12.8, 2x RTX 4090)
+torch==2.8.0
+torchvision==0.23.0
+timm==1.0.24
+numpy==2.0.2
+pandas==2.2.3
+scipy==1.13.1
+scikit-learn==1.6.1
+xgboost==2.1.4
+pillow==11.1.0
+matplotlib==3.9.4
+seaborn==0.13.2
+openpyxl==3.1.5
+tqdm==4.67.1
+opencv-python
+statsmodels       # only analyse_subgroups2.py
+
+# Optional
+# torchxrayvision   # only train_xrv.py / xrv_pooled_ensemble.py (XRV backbone screen)
+# python-pptx       # only the deck builders (make_deck.py, append_slides.py, update_deck.py, make_paper_deck.py)
+# detectron2        # only vhs_baseline/ (separate env, see vhs_baseline/README.md)

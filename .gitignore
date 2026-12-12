@@ -1,0 +1,30 @@
+# patient data and anything derived per study: never commit
+Veterinarysample5/
+*.jpg
+*.jpeg
+*.png
+Charlie_labels.csv
+labels_per_image.csv
+splits*.csv
+Thorax_db.xlsx
+*.xlsx
+runs/
+final_set/
+img_cache*/
+vhs_baseline/out/
+# models and environments
+*.pt
+*.pth
+*.ckpt
+vhs_baseline/weights/
+vhs_baseline/third_party/
+vhs_baseline/d2env/
+# generated outputs (rebuild with reproduce/08_tables_figures.sh)
+figures/
+tables/
+logs/
+reproduce_report.json
+# python
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/

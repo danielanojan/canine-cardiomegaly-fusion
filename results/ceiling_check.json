@@ -1,0 +1,39 @@
+{
+ "n": 2147,
+ "pos": 424,
+ "view_auc": {
+  "DV": 0.8286309530327752,
+  "LeftLat": 0.8373503871045457,
+  "RightLat": 0.8302981854816632
+ },
+ "mean_auc": 0.8717955737579254,
+ "oracle_best_view_auc": 0.9753679409542374,
+ "best_fixed_weights_on_test": {
+  "weights": {
+   "DV": 0.342,
+   "LeftLat": 0.329,
+   "RightLat": 0.329
+  },
+  "auc": 0.8719050799943057
+ },
+ "pos_missed_by_all_views": 43,
+ "pos_missed_by_all_frac": 0.10141509433962265,
+ "missed_by_all_grades": {
+  "Mild cardiomegaly": 38,
+  "Moderate cardiomegaly": 5
+ },
+ "pos_caught_by_some_view_missed_by_mean": 83,
+ "views_all_agree_frac": 0.6516068933395436,
+ "within_class_logit_corr": {
+  "0": [
+   0.49,
+   0.47,
+   0.46
+  ],
+  "1": [
+   0.51,
+   0.51,
+   0.54
+  ]
+ }
+}

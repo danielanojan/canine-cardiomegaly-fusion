@@ -1,0 +1,126 @@
+{
+ "n_studies": 2147,
+ "segmentation": {
+  "LeftLat_ok": 0.882,
+  "RightLat_ok": 0.896,
+  "DV_ok": 1.0,
+  "vhs_views_used": {
+   "both laterals": 1763,
+   "RightLat only": 161,
+   "LeftLat only": 131,
+   "none": 92
+  },
+  "vhs_available_by_label": {
+   "0": 0.959,
+   "1": 0.95
+  }
+ },
+ "auc": {
+  "on studies with VHS (n=2055)": {
+   "VHS": [
+    0.6633,
+    0.63,
+    0.696
+   ],
+   "B0 tuned": [
+    0.8704,
+    0.8495,
+    0.8899
+   ],
+   "B0 original": [
+    0.8562,
+    0.8355,
+    0.8765
+   ],
+   "B0 tuned - VHS": {
+    "diff": 0.2072,
+    "ci95": [
+     0.1728,
+     0.2422
+    ],
+    "p": 0.0
+   },
+   "B0 original - VHS": {
+    "diff": 0.1929,
+    "ci95": [
+     0.1575,
+     0.23
+    ],
+    "p": 0.0
+   }
+  },
+  "on studies with CTR (n=2146)": {
+   "CTR": [
+    0.7708,
+    0.7453,
+    0.7961
+   ],
+   "B0 tuned": [
+    0.872,
+    0.8525,
+    0.8903
+   ],
+   "B0 tuned - CTR": {
+    "diff": 0.1012,
+    "ci95": [
+     0.0724,
+     0.1293
+    ],
+    "p": 0.0
+   }
+  },
+  "all studies": {
+   "B0 tuned": [
+    0.8718,
+    0.8523,
+    0.8903
+   ],
+   "B0 original": [
+    0.8575,
+    0.8368,
+    0.8765
+   ]
+  },
+  "vhs_LeftLat alone (n=1894)": {
+   "AUC [95% CI]": [
+    0.6592,
+    0.6257,
+    0.6918
+   ]
+  },
+  "vhs_RightLat alone (n=1924)": {
+   "AUC [95% CI]": [
+    0.655,
+    0.62,
+    0.6878
+   ]
+  }
+ },
+ "spearman_vhs_vs_b0_tuned": 0.224
+}
+                     subset                    method    n  TP  FP   TN  FN  sensitivity  specificity  balanced_acc  accuracy   PPV   NPV
+all studies with that score      VHS > 10.7 (authors) 2055 176 332 1320 227        0.437        0.799         0.618     0.728 0.346 0.853
+all studies with that score VHS, val-chosen threshold 2055 218 546 1106 185        0.541        0.669         0.605     0.644 0.285 0.857
+all studies with that score    CTR >= 0.667 (authors) 2146 321 620 1102 103        0.757        0.640         0.699     0.663 0.341 0.915
+all studies with that score      Auto (VHS, else CTR) 2147 192 361 1362 232        0.453        0.790         0.622     0.724 0.347 0.854
+all studies with that score     B0 tuned (val-Youden) 2147 298 247 1476 126        0.703        0.857         0.780     0.826 0.547 0.921
+all studies with that score  B0 original (val-Youden) 2147 345 446 1277  79        0.814        0.741         0.777     0.755 0.436 0.942
+           studies with VHS      VHS > 10.7 (authors) 2055 176 332 1320 227        0.437        0.799         0.618     0.728 0.346 0.853
+           studies with VHS VHS, val-chosen threshold 2055 218 546 1106 185        0.541        0.669         0.605     0.644 0.285 0.857
+           studies with VHS    CTR >= 0.667 (authors) 2054 305 591 1060  98        0.757        0.642         0.699     0.665 0.340 0.915
+           studies with VHS      Auto (VHS, else CTR) 2055 176 332 1320 227        0.437        0.799         0.618     0.728 0.346 0.853
+           studies with VHS     B0 tuned (val-Youden) 2055 278 231 1421 125        0.690        0.860         0.775     0.827 0.546 0.919
+           studies with VHS  B0 original (val-Youden) 2055 325 415 1237  78        0.806        0.749         0.778     0.760 0.439 0.941
+                grade    n  VHS available  median VHS  median CTR  % called positive: VHS > 10.7 (authors)  % called positive: VHS, val-chosen threshold  % called positive: CTR >= 0.667 (authors)  % called positive: Auto (VHS, else CTR)  % called positive: B0 tuned (val-Youden)  % called positive: B0 original (val-Youden)
+      No cardiomegaly 1723          0.959        9.96       0.645                                    0.201                                         0.331                                      0.360                                    0.210                                     0.143                                        0.259
+    Mild cardiomegaly  263          0.973       10.29       0.699                                    0.340                                         0.473                                      0.730                                    0.350                                     0.570                                        0.719
+Moderate cardiomegaly  101          0.941       10.62       0.710                                    0.474                                         0.558                                      0.723                                    0.475                                     0.881                                        0.950
+  Severe cardiomegaly   60          0.867       11.95       0.732                                    0.846                                         0.846                                      0.933                                    0.867                                     0.983                                        1.000
+vhs_call_10.7         VHS neg        VHS pos       
+b0_tuned_call          B0 neg B0 pos  B0 neg B0 pos
+grade                                              
+Mild cardiomegaly          74     95      38     49
+Moderate cardiomegaly       6     44       6     39
+No cardiomegaly          1141    179     280     52
+Severe cardiomegaly         0      8       1     43
+{'VHS>10.7 vs B0 tuned': {'n': 2055, 'agreement': np.float64(0.683), 'kappa': np.float64(0.149)}, 'VHS val-thr vs B0 tuned': {'n': 2055, 'agreement': np.float64(0.617), 'kappa': np.float64(0.12)}, 'CTR vs B0 tuned': {'n': 2146, 'agreement': np.float64(0.667), 'kappa': np.float64(0.291)}}
